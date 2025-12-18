@@ -1,0 +1,7 @@
+{
+  "name": "GuardianOS Security Monitoring",
+  "description": "A comprehensive security monitoring system featuring real-time GPS tracking, geofencing, role-based access control, and incident logging.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
